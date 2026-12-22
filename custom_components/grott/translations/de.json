@@ -1,0 +1,35 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Bereits eingerichtet"
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Bitte versuche es erneut",
+      "invalid_auth": "Ungültige Zugangsdaten",
+      "too_many_requests": "Zu viele Anfragen. Versuche es später erneut.",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "step": {
+      "user": {
+        "description": "Grott wird eingerichtet.",
+        "data": {
+          "device_id": "Geräte-ID (bei + belassen, um alle Geräte über MQTT automatisch zu erkennen)",
+          "calc_values": "Zusätzliche Werte aus MQTT-Rohdaten berechnen"
+        },
+        "title": "Gib deine Gerätedaten ein"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "description": "Grott wird eingerichtet.",
+        "data": {
+          "device_id": "Geräte-ID (bei + belassen, um alle Geräte über MQTT automatisch zu erkennen)",
+          "calc_values": "Zusätzliche Werte aus MQTT-Rohdaten berechnen"
+        },
+        "title": "Gib deine Gerätedaten ein"
+      }
+    }
+  }
+}
