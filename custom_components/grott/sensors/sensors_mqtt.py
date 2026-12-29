@@ -1408,7 +1408,7 @@ SENSORS = [
     "icon": "mdi:thermometer",
     "func": lambda js: js['values']["buck2_ntc"],
     "divider": 10,
-    "unique_name": "mqtt_129",
+    "unique_name": "mqtt_137",
   },
   {
     "name": "Output Current",
